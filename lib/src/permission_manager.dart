@@ -50,9 +50,11 @@ import 'models/models.dart';
 /// - [requestNotification] - 通知权限
 /// - 以及更多...
 class PermissionManager {
-  static final PermissionManager _instance = PermissionManager._internal();
   factory PermissionManager() => _instance;
+
   PermissionManager._internal();
+
+  static final PermissionManager _instance = PermissionManager._internal();
 
   /// 请求单个权限
   Future<PermissionStatusInfo> requestPermission(

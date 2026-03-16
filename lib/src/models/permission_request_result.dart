@@ -2,6 +2,16 @@ import 'permission_status_info.dart';
 
 /// 权限请求结果
 class PermissionRequestResult {
+  PermissionRequestResult({
+    required this.permissions,
+    DateTime? timestamp,
+  })  : allGranted = permissions.every((p) => p.isGranted),
+        granted = permissions.where((p) => p.isGranted).toList(),
+        denied = permissions.where((p) => p.isDenied).toList(),
+        permanentlyDenied =
+            permissions.where((p) => p.isPermanentlyDenied).toList(),
+        timestamp = timestamp ?? DateTime.now();
+
   /// 请求的权限列表
   final List<PermissionStatusInfo> permissions;
 
@@ -19,16 +29,6 @@ class PermissionRequestResult {
 
   /// 请求时间
   final DateTime timestamp;
-
-  PermissionRequestResult({
-    required this.permissions,
-    DateTime? timestamp,
-  })  : allGranted = permissions.every((p) => p.isGranted),
-        granted = permissions.where((p) => p.isGranted).toList(),
-        denied = permissions.where((p) => p.isDenied).toList(),
-        permanentlyDenied =
-            permissions.where((p) => p.isPermanentlyDenied).toList(),
-        timestamp = timestamp ?? DateTime.now();
 
   /// 是否有被拒绝的权限
   bool get hasDenied => denied.isNotEmpty;

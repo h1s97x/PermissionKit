@@ -2,6 +2,15 @@ import 'package:permission_handler/permission_handler.dart' as ph;
 
 /// 权限状态信息
 class PermissionStatusInfo {
+  /// 创建权限状态信息
+  PermissionStatusInfo({
+    required this.permission,
+    required this.status,
+    required this.name,
+    this.description,
+    DateTime? timestamp,
+  }) : timestamp = timestamp ?? DateTime.now();
+
   /// 权限类型
   final ph.Permission permission;
 
@@ -16,14 +25,6 @@ class PermissionStatusInfo {
 
   /// 检查时间
   final DateTime timestamp;
-
-  PermissionStatusInfo({
-    required this.permission,
-    required this.status,
-    required this.name,
-    this.description,
-    DateTime? timestamp,
-  }) : timestamp = timestamp ?? DateTime.now();
 
   /// 是否已授权
   bool get isGranted => status.isGranted;
