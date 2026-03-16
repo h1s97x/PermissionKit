@@ -44,7 +44,7 @@
 /// - macOS
 ///
 /// 更多信息请查看 [README](https://github.com/h1s97x/PermissionKit)
-library permission_kit;
+library;
 
 export 'src/permission_manager.dart';
 export 'src/permission_dialog.dart';

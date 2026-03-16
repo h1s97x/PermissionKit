@@ -42,6 +42,7 @@ class PermissionRequestResult {
     return granted.length / permissions.length;
   }
 
+  /// 转换为 JSON
   Map<String, dynamic> toJson() {
     return {
       'permissions': permissions.map((p) => p.toJson()).toList(),

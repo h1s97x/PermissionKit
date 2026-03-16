@@ -43,6 +43,7 @@ class PermissionStatusInfo {
   /// 是否需要请求
   bool get needsRequest => isDenied || isRestricted;
 
+  /// 转换为 JSON
   Map<String, dynamic> toJson() {
     return {
       'permission': permission.toString(),
