@@ -14,6 +14,21 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+### [1.0.2] - 2026-03-16
+
+#### Fixed
+
+- Fixed constructor ordering warnings in model classes
+- Fixed constructor ordering in PermissionManager singleton
+- Improved code analysis compliance
+
+#### Improved
+
+- Enhanced code quality and analysis compliance
+- Better code organization following Dart best practices
+
+---
+
 ### [1.0.1] - 2026-03-16
 
 #### Improved
@@ -99,6 +114,21 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 格式基于 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.0.0/)，
 本项目遵循 [语义化版本](https://semver.org/lang/zh-CN/)。
+
+### [1.0.2] - 2026-03-16
+
+#### 修复
+
+- 修复模型类中的构造函数顺序警告
+- 修复 PermissionManager 单例中的构造函数顺序
+- 改进代码分析合规性
+
+#### 改进
+
+- 增强代码质量和分析合规性
+- 更好地遵循 Dart 最佳实践的代码组织
+
+---
 
 ### [1.0.1] - 2026-03-16
 

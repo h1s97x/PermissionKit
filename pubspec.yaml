@@ -1,6 +1,6 @@
 name: permission_kit
 description: A comprehensive permission management toolkit for Flutter with unified permission requests, status checks, and settings navigation.
-version: 1.0.1
+version: 1.0.2
 homepage: https://github.com/h1s97x/PermissionKit
 repository: https://github.com/h1s97x/PermissionKit
 issue_tracker: https://github.com/h1s97x/PermissionKit/issues
