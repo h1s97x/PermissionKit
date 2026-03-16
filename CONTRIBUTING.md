@@ -2,7 +2,6 @@
 
 感谢您对 Permission Kit 项目的关注！本指南将帮助您为项目做出贡献。
 
-[English Version](CONTRIBUTING_EN.md)
 
 ## 架构概览
 
