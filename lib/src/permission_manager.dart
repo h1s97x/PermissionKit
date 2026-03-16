@@ -3,6 +3,52 @@ import 'package:permission_handler/permission_handler.dart' as ph;
 import 'models/models.dart';
 
 /// 权限管理器
+///
+/// 提供统一的权限请求、检查和管理接口。
+///
+/// 使用单例模式，确保全局只有一个实例。
+///
+/// ## 基本使用
+///
+/// ```dart
+/// final manager = PermissionManager();
+///
+/// // 请求单个权限
+/// final result = await manager.requestCamera();
+/// if (result.isGranted) {
+///   print('相机权限已授权');
+/// }
+///
+/// // 请求多个权限
+/// final results = await manager.requestPermissions([
+///   Permission.camera,
+///   Permission.microphone,
+/// ]);
+/// print('授权率: ${results.grantedRate}');
+/// ```
+///
+/// ## 权限检查
+///
+/// ```dart
+/// // 检查单个权限
+/// final status = await manager.checkPermission(Permission.camera);
+/// if (status.isGranted) {
+///   print('相机权限已授权');
+/// } else if (status.isPermanentlyDenied) {
+///   // 引导用户去设置
+///   await manager.openAppSettings();
+/// }
+/// ```
+///
+/// ## 快捷方法
+///
+/// 提供了常用权限的快捷方法：
+/// - [requestCamera] - 相机权限
+/// - [requestPhotos] - 相册权限
+/// - [requestMicrophone] - 麦克风权限
+/// - [requestLocation] - 位置权限
+/// - [requestNotification] - 通知权限
+/// - 以及更多...
 class PermissionManager {
   static final PermissionManager _instance = PermissionManager._internal();
   factory PermissionManager() => _instance;
