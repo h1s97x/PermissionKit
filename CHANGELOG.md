@@ -1,13 +1,96 @@
-# 更新日志
+# Changelog | 更新日志
+
+## Table of Contents | 目录
+
+- [English](#english)
+- [中文](#中文)
+
+---
+
+## English
+
+All notable changes to this project will be documented in this file.
+
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
+and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+### [1.0.0] - 2026-03-11
+
+#### Added
+
+- Initial release of permission_kit
+- Unified permission request API
+- Permission status checking
+- Built-in permission dialogs
+- Settings navigation
+- Batch permission management
+- Permission result analysis
+- Quick methods for common permissions
+- Cross-platform support (Android, iOS, Windows, Linux, macOS)
+
+#### Features
+
+- **PermissionManager**: Main permission management class
+- **PermissionDialog**: Permission dialog helper class
+- **PermissionStatusInfo**: Permission status information model
+- **PermissionRequestResult**: Permission request result model
+
+#### Permission Management
+
+- Request single permission
+- Request multiple permissions
+- Check permission status
+- Check multiple permissions status
+- Open app settings
+- Check permanently denied status
+- Check should show rationale
+- Check service enabled status
+
+#### Quick Methods
+
+- Camera permission
+- Photos permission
+- Microphone permission
+- Location permission
+- Location always permission
+- Notification permission
+- Contacts permission
+- Calendar permission
+- Storage permission
+- Bluetooth permission
+
+#### Dialog Helpers
+
+- Rationale dialog
+- Denied dialog
+- Permanently denied dialog
+- Multiple permissions dialog
+- Result dialog
+
+#### Documentation
+
+- Comprehensive README with usage examples
+- Getting started guide
+- API documentation
+- Example app with beautiful UI
+- Chinese language support
+
+#### Dependencies
+
+- permission_handler: ^11.0.0 - Permission handling
+
+---
+
+## 中文
 
 本项目的所有重要更改都将记录在此文件中。
 
 格式基于 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.0.0/)，
 本项目遵循 [语义化版本](https://semver.org/lang/zh-CN/)。
 
-## [1.0.0] - 2026-03-11
+### [1.0.0] - 2026-03-11
 
-### 新增
+#### 新增
 
 - permission_kit 首次发布
 - 统一的权限请求 API
@@ -19,14 +102,14 @@
 - 常用权限快捷方法
 - 跨平台支持（Android、iOS、Windows、Linux、macOS）
 
-### 功能特性
+#### 功能特性
 
 - **PermissionManager**: 主要的权限管理类
 - **PermissionDialog**: 权限对话框辅助类
 - **PermissionStatusInfo**: 权限状态信息模型
 - **PermissionRequestResult**: 权限请求结果模型
 
-### 权限管理
+#### 权限管理
 
 - 请求单个权限
 - 请求多个权限
@@ -37,7 +120,7 @@
 - 检查是否应显示权限说明
 - 检查服务启用状态
 
-### 快捷方法
+#### 快捷方法
 
 - 相机权限
 - 相册权限
@@ -50,7 +133,7 @@
 - 存储权限
 - 蓝牙权限
 
-### 对话框辅助
+#### 对话框辅助
 
 - 权限说明对话框
 - 权限拒绝对话框
@@ -58,7 +141,7 @@
 - 多权限请求对话框
 - 结果展示对话框
 
-### 文档
+#### 文档
 
 - 包含使用示例的完整 README
 - 快速入门指南
@@ -66,6 +149,6 @@
 - 精美 UI 的示例应用
 - 中文语言支持
 
-### 依赖
+#### 依赖
 
 - permission_handler: ^11.0.0 - 权限处理核心库
