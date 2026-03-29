@@ -14,6 +14,23 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+### [1.0.3] - 2026-03-29
+
+#### Fixed
+
+- Fixed Android package name from `com.example.permission_kit` to `dev.fluttercommunity.permission_kit`
+- Implemented complete Android native plugin with permission checking, settings navigation, and system information
+- Fixed plugin loading issues by correcting package declaration and directory structure
+
+#### Improved
+
+- Enhanced Android platform support with native implementations
+- Added permission group information retrieval
+- Added system information retrieval
+- Better compatibility with FlutterCommunity package naming standards
+
+---
+
 ### [1.0.2] - 2026-03-16
 
 #### Fixed
@@ -114,6 +131,23 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 格式基于 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.0.0/)，
 本项目遵循 [语义化版本](https://semver.org/lang/zh-CN/)。
+
+### [1.0.3] - 2026-03-29
+
+#### 修复
+
+- 修复 Android 包名从 `com.example.permission_kit` 更改为 `dev.fluttercommunity.permission_kit`
+- 实现完整的 Android 原生插件，包括权限检查、设置导航和系统信息获取
+- 修复插件加载问题，修正包声明和目录结构
+
+#### 改进
+
+- 增强了 Android 平台支持的原生实现
+- 添加了权限组信息检索功能
+- 添加了系统信息检索功能
+- 更好的兼容 FlutterCommunity 包命名规范
+
+---
 
 ### [1.0.2] - 2026-03-16
 
